@@ -83,29 +83,7 @@ FinTrack-Pro/
 
 ---
 
-# 🚀 Getting Started
 
-### Clone Repository
-
-```bash
-git clone https://github.com/lalitverse/domproject.git
-```
-
-### Open Project
-
-```bash
-cd domproject
-```
-
-Simply open:
-
-```text
-index.html
-```
-
-or run using VS Code Live Server.
-
----
 
 # 💾 Data Storage
 
@@ -149,25 +127,10 @@ This project demonstrates:
 
 ---
 
-# 📸 Screenshots
-
-Add screenshots here:
-
-```text
-assets/screenshots/dashboard.png
-assets/screenshots/settings.png
-assets/screenshots/darkmode.png
-```
-
----
 
 # 👨💻 Author
 
 ### Lalit Hirvey
 
 - GitHub: https://github.com/lalitverse
-- LinkedIn: https://www.linkedin.com/
-
----
-
-## ⭐ If you like this project, don't forget to give it a star!
+- LinkedIn: https://www.linkedin.com/lalit-hirvey-0558b8327
